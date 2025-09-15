@@ -1,0 +1,42 @@
+Analysis Report - Java Syntax Handson
+
+1. Analisis Error:
+-ada spasi di variable double dan saya perbaiki dengan menhapus spasi pada variabel tersebut.
+-pada tipe data int claas adalah satu kunci java jadi hal itu membuat code menjadi error. dan cara yang saya laukan adalah
+menggantinya menjadi yang lain seperti kelas.
+-pada tipe data int menggunakan variabel yang ada angka, dimana jika ada angaka maka akan berpotensi error, jadi hal yang saya lakukan adalah dengan menghapus
+angka tersebut sehingga code bisa berjalan dengan baik tanpa adanya error.
+
+2.Naming Convention
+    A. namaLengkapMahasiswa, karna dimulai dari huruf kecil
+       hanya menggunakan huruf dan tidak menggunkana spasi
+    B. alamatRumah,huruf pertama pada kata Rumah menggunakan huruf kapital
+    C. jumlahSKS, karna kata pertama menggunakan huruf kecil dan kada kedua yang merupakan singkatan menggunakan huruf kapital
+
+3.
+
+Bagian B: Tipe Data dan Casting
+1.Perbandingan pembagian antara int vs double cukup terlihat berbeda dimana jika kita menggunakan int, hasilnya akan dihiutng menjdi bilangan bulat, sedangkan untuk double,
+ketika kita menggunkannya pada pembagian maka hasilnya akan lebih presisi dimana double cocok digunakan untuk perhitungan matematika. contoh
+jika int angka1 =9
+     int angka2 =2
+     int pembagian = angka1/angka2;
+     hasilnya = 4.
+
+namun jika double angka1 =9
+            double angka2=2
+            double pembagian= angka1/angka2;
+            hasilnya = 4,5.
+
+
+ 2. Data loss yang paling signifikan pada code yang ada adalah pada bagian penilaian karena desimalnya hilang  87.65 ke 87
+ 3. ketika menginput angka 300 untuk tipe byte pada code, maka akan error, karena tipe byte hnya bisa menyimpada nilai -128 samapi 127 saja. ketika lewat dari angka tersebut maka akan secara otomatis error dan program tak dapat dijalankan
+ 4. dari semua program yang sudah saya buat tipe yang paling beresiko untuk menyebabkan kesaalahan adalah datalossstudy dan Datallimits. mengapa karena pada program tersebut kita melakukan konversi dari tipe data besa ke kecil. yang hasil akhirnya jauh berbeda
+ bahkan bisa menjadi angka negatif
+
+
+ Bagian C: Input/Output
+ 1. pada BiodataMahasiswa ada beberapa method yang saya gunakan antara lain seperti :
+  a. nextline(). ini digunakan karena bisa membaca seluruh baris termasuk spasi yang sangt berguna untuk teks panjang
+  b. nextint() saya mengguakan method ini kaena dipakai untu input berupa angak bulat seperti semester berapa dan tahun masuk berapa. karena ini memang kegunaannya untuk input bilangan bulat.
+2. ketika pada program Gradecalculator memasukan angka yang dilurat rentang 0-100, maka secara otomatis program akan meminta kembali penggna untuk memasukan angak yang benar  yaitu angka  0-100. dan itu akan terus terjadi samapi pengguna intput nilai yang benar
